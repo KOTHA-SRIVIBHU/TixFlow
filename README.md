@@ -31,8 +31,8 @@ Visit: http://localhost:3000
 
 ## .env.example
 
-```
-DATABASE_URL="file:./dev.db"
+```env
+DATABASE_URL="postgresql://postgres.[YOUR-PROJECT-REF]:[YOUR-PASSWORD]@aws-0-[REGION].pooler.supabase.com:6543/postgres?pgbouncer=true"
 JWT_SECRET="your_super_secret_jwt_key_here"
 ```
 
